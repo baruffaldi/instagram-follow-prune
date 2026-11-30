@@ -71,7 +71,7 @@ Lo script cerca questi file dentro lo zip (nella cartella `connections/followers
 
 1. Apri **https://www.instagram.com** dal computer, già loggato.
 2. Apri la console degli strumenti per sviluppatori (`F12`, scheda **Console**).
-3. Apri `ig-follow-prune.js`(ig-follow-prune.js), copia **tutto** il contenuto e incollalo nella console. Se il browser lo richiede, scrivi prima `allow pasting` e premi invio. Poi premi invio.
+3. Apri [ig-follow-prune.js](ig-follow-prune.js), copia **tutto** il contenuto e incollalo nella console. Se il browser lo richiede, scrivi prima `allow pasting` e premi invio. Poi premi invio.
 4. Compare in basso a destra una pillola grigia. **Clicca su un profilo qualsiasi** (anche il tuo): lo script ha bisogno di vedere una richiesta reale del sito per copiarne i parametri di sessione. Appena pronto, il pannello si apre da solo.
 5. **Carica lo `.zip`** dell'esportazione: trascinalo nell'area tratteggiata o cliccala per sceglierlo. Vedrai il riepilogo (seguiti, follower, pendenti, non ti seguono, amici stretti) e premi **Continua**.
 
