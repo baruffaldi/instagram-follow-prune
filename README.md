@@ -1,4 +1,4 @@
-# Instagram Cleanup
+# Instagram Follow Prune
 
 🇬🇧 English · [🇮🇹 Italiano](README.it.md)
 
