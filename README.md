@@ -73,7 +73,7 @@ The script looks for these files inside the zip (in the `connections/followers_a
 
 1. Open **https://www.instagram.com** on your computer, already logged in.
 2. Open the developer tools console (`F12`, **Console** tab).
-3. Open `ig-pulizia.js`, copy **all** of its content and paste it into the console. If the browser asks, first type `allow pasting` and press enter. Then press enter.
+3. Open `ig-follow-prune.js`, copy **all** of its content and paste it into the console. If the browser asks, first type `allow pasting` and press enter. Then press enter.
 4. A grey pill appears at the bottom right. **Click on any profile** (even your own): the script needs to see a real request from the site to copy its session parameters. As soon as it's ready, the panel opens by itself.
 5. **Load the export `.zip`**: drag it into the dashed area or click the area to choose it. You'll see the summary (following, followers, pending, don't follow you back, close friends); then press **Continua** (Continue).
 
